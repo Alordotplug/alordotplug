@@ -1,5 +1,5 @@
 # Telegram Media Catalog Bot
-
+m
 A production-ready Telegram bot for managing and browsing a media product catalog. The bot automatically monitors a Telegram channel for new products and provides users with an intuitive interface for browsing, searching, and receiving notifications.
 
 ## 📚 Documentation
